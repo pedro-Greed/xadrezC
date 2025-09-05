@@ -1,0 +1,44 @@
+#include <stdio.h>
+
+// Constantes para os limites de movimentação das peças
+#define BISPO_MOV 5
+#define TORRE_MOV 5
+#define RAINHA_MOV 8
+
+int main() {
+    // Variáveis para controlar os passos dos movimentos
+    int passo;
+
+    // Movimentação do Bispo - diagonal superior direita
+    // Usa estrutura for para controle dos passos
+    printf("Movimentação do Bispo (Diagonal Superior Direita):\n");
+    for (passo = 1; passo <= BISPO_MOV; passo++) {
+        // Bispo na diagonal significa mover 'Cima' + 'Direita'
+        printf("Passo %d: ", passo);
+        printf("Cima\n");
+        printf("Direita\n");
+        printf("\n");
+    }
+
+    // Movimentação da Torre - para a direita
+    // Usa estrutura while para controle dos passos
+    printf("Movimentação da Torre (Direita):\n");
+    passo = 1;
+    while (passo <= TORRE_MOV) {
+        printf("Passo %d: ", passo);
+        printf("Direita\n\n");
+        passo++;
+    }
+
+    // Movimentação da Rainha - para a esquerda
+    // Usa estrutura do-while para controle dos passos
+    printf("Movimentação da Rainha (Esquerda):\n");
+    passo = 1;
+    do {
+        printf("Passo %d: ", passo);
+        printf("Esquerda\n\n");
+        passo++;
+    } while (passo <= RAINHA_MOV);
+
+    return 0;
+}
